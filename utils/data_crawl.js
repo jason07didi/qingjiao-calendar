@@ -2056,27 +2056,29 @@ const ITEMS = [
     "deadlineEstimated": false
   },
   {
-    "id": "cw1gv0p0t",
+    "id": "cw19st0z6",
     "type": "project",
-    "title": "科技部国际合作司关于征集2026年度“中韩青年科学家交流计划”中国青年科学家赴韩工作交流项目的通知",
-    "org": "中华人民共和国科学技术部",
-    "region": "国家",
-    "level": "national",
+    "title": "关于发布《三江实验室2026年度项目申报指南》的通知",
+    "org": "吉林省科学技术厅",
+    "region": "吉林",
+    "level": "province",
     "disciplines": [
       "城乡规划",
       "建筑",
+      "风景园林",
+      "环境设计",
       "城市气候",
       "环境健康"
     ],
-    "deadline": "2026-10-31",
-    "deadlineText": "10月31日截止（原文摘录，请核对）",
-    "publishedAt": "2026-10-16",
-    "sourceUrl": "https://www.most.gov.cn/tztg/202610/t20261014_197499.html",
-    "sourceName": "科技部 · 通知通告",
+    "deadline": "2026-10-30",
+    "deadlineText": "10月30日截止（原文摘录，请核对）",
+    "publishedAt": "2026-10-19",
+    "sourceUrl": "https://kjt.jl.gov.cn/xwzx/tzgg/202610/t20261016_3679412.html",
+    "sourceName": "吉林省科学技术厅 · 通知公告",
     "summary": "",
     "deadlineEstimated": true,
     "deadlineFrom": "detail",
-    "deadlineSnippet": "…于2026年10月31日17:00前将最终申报材料报送至项目申报邮箱，逾期不予受理。 （五）受理流程 1.形式审查:"
+    "deadlineSnippet": "…受理截止时间为2026年10月30日16时，推荐单位须派专人将纸件送至三江实验室，三江实验室联系人及地址见本文第六部"
   },
   {
     "id": "cw1f69inx",
@@ -2134,6 +2136,31 @@ const ITEMS = [
     "sourceName": "泛研网",
     "summary": "",
     "deadlineEstimated": false
+  },
+  {
+    "id": "cw16ojps1",
+    "type": "project",
+    "title": "福建省科学技术厅 福建社会科学院关于组织申报2026年福建省创新战略研究计划联合项目的通知",
+    "org": "福建省科学技术厅",
+    "region": "福建",
+    "level": "province",
+    "disciplines": [
+      "城乡规划",
+      "建筑",
+      "风景园林",
+      "环境设计",
+      "城市气候",
+      "环境健康"
+    ],
+    "deadline": "2026-11-24",
+    "deadlineText": "11月24日截止（原文摘录，请核对）",
+    "publishedAt": "2026-10-08",
+    "sourceUrl": "http://kjt.fujian.gov.cn/xxgk/tzgg/202609/t20260930_7220915.htm",
+    "sourceName": "福建省科学技术厅 · 通知公告",
+    "summary": "",
+    "deadlineEstimated": true,
+    "deadlineFrom": "detail",
+    "deadlineSnippet": "…推荐截止时间为2026年11月24日。 五、项目经费管理与结题要求 （一）项目经费管理 项目经费参照《福建省级科技计"
   },
   {
     "id": "cw1dw2ess",
@@ -2427,6 +2454,27 @@ const ITEMS = [
     "deadlineEstimated": true
   },
   {
+    "id": "cw12j8org",
+    "type": "project",
+    "title": "何梁何利基金2026年度颁奖大会在京举行",
+    "org": "科技部",
+    "region": "国家",
+    "level": "national",
+    "disciplines": [
+      "环境科学",
+      "遥感",
+      "生态学",
+      "社会科学"
+    ],
+    "deadline": "",
+    "deadlineText": "通知发布日 2026年12月4日（截止日待核实）",
+    "publishedAt": "2026-12-04",
+    "sourceUrl": "https://www.most.gov.cn/kjbgz/202612/t20261204_197865.html",
+    "sourceName": "科技部",
+    "summary": "",
+    "deadlineEstimated": true
+  },
+  {
     "id": "cwn0yejr",
     "type": "project",
     "title": "湖北省科技计划项目2026年第九批验收结果公示",
@@ -2469,27 +2517,6 @@ const ITEMS = [
     "publishedAt": "2026-12-04",
     "sourceUrl": "https://kw.beijing.gov.cn/zwgk/tzgg/202612/t20261204_4967613.html",
     "sourceName": "北京市科学技术委员会 · 通知公告",
-    "summary": "",
-    "deadlineEstimated": true
-  },
-  {
-    "id": "cw12j8org",
-    "type": "project",
-    "title": "何梁何利基金2026年度颁奖大会在京举行",
-    "org": "科技部",
-    "region": "国家",
-    "level": "national",
-    "disciplines": [
-      "环境科学",
-      "遥感",
-      "生态学",
-      "社会科学"
-    ],
-    "deadline": "",
-    "deadlineText": "通知发布日 2026年12月4日（截止日待核实）",
-    "publishedAt": "2026-12-04",
-    "sourceUrl": "https://www.most.gov.cn/kjbgz/202612/t20261204_197865.html",
-    "sourceName": "科技部",
     "summary": "",
     "deadlineEstimated": true
   },
@@ -2538,6 +2565,75 @@ const ITEMS = [
     "deadlineEstimated": true
   },
   {
+    "id": "cw4nm5gz",
+    "type": "project",
+    "title": "关于公布2026年山东省概念验证中心认定名单的通知",
+    "org": "山东省科学技术厅",
+    "region": "山东",
+    "level": "province",
+    "disciplines": [
+      "城乡规划",
+      "建筑",
+      "风景园林",
+      "环境设计",
+      "城市气候",
+      "环境健康"
+    ],
+    "deadline": "",
+    "deadlineText": "通知发布日 2026年12月4日（截止日待核实）",
+    "publishedAt": "2026-12-04",
+    "sourceUrl": "http://kjt.shandong.gov.cn/art/2026/12/4/art_13360_10337590.html",
+    "sourceName": "山东省科学技术厅 · 通知公告",
+    "summary": "",
+    "deadlineEstimated": true
+  },
+  {
+    "id": "cwwywxbl",
+    "type": "project",
+    "title": "关于公布2026年山东省科技成果转化中试示范基地认定名单的通知",
+    "org": "山东省科学技术厅",
+    "region": "山东",
+    "level": "province",
+    "disciplines": [
+      "城乡规划",
+      "建筑",
+      "风景园林",
+      "环境设计",
+      "城市气候",
+      "环境健康"
+    ],
+    "deadline": "",
+    "deadlineText": "通知发布日 2026年12月4日（截止日待核实）",
+    "publishedAt": "2026-12-04",
+    "sourceUrl": "http://kjt.shandong.gov.cn/art/2026/12/4/art_13360_10337570.html",
+    "sourceName": "山东省科学技术厅 · 通知公告",
+    "summary": "",
+    "deadlineEstimated": true
+  },
+  {
+    "id": "cw1y5sx0q",
+    "type": "project",
+    "title": "关于公开征求《山东省科技创新尽职免责工作指引（试行）（征求意见稿）》意见建议的通知",
+    "org": "山东省科学技术厅",
+    "region": "山东",
+    "level": "province",
+    "disciplines": [
+      "城乡规划",
+      "建筑",
+      "风景园林",
+      "环境设计",
+      "城市气候",
+      "环境健康"
+    ],
+    "deadline": "",
+    "deadlineText": "通知发布日 2026年12月4日（截止日待核实）",
+    "publishedAt": "2026-12-04",
+    "sourceUrl": "http://kjt.shandong.gov.cn/art/2026/12/3/art_13360_10337510.html",
+    "sourceName": "山东省科学技术厅 · 通知公告",
+    "summary": "",
+    "deadlineEstimated": true
+  },
+  {
     "id": "cw14zhlwx",
     "type": "project",
     "title": "云南省科学技术厅 云南省财政厅 国家税务总局云南省税务局关于取消云南九九彩印有限公司高新技术企业资格的公告",
@@ -2580,95 +2676,6 @@ const ITEMS = [
     "publishedAt": "2026-12-04",
     "sourceUrl": "https://stcsm.sh.gov.cn/zwgk/tzgs/qttzgs/#rightSidebar",
     "sourceName": "上海市科学技术委员会 · 通知告示",
-    "summary": "",
-    "deadlineEstimated": true
-  },
-  {
-    "id": "cw2l7c4e",
-    "type": "project",
-    "title": "2026年度湖北省自然科学研究系列专业技术职务任职资格评审结果公示",
-    "org": "湖北省科学技术厅",
-    "region": "湖北",
-    "level": "province",
-    "disciplines": [
-      "城乡规划",
-      "建筑",
-      "风景园林",
-      "环境设计",
-      "城市气候",
-      "环境健康"
-    ],
-    "deadline": "",
-    "deadlineText": "通知发布日 2026年12月4日（截止日待核实）",
-    "publishedAt": "2026-12-04",
-    "sourceUrl": "https://kjt.hubei.gov.cn/kjdt/tzgg/202612/t20261203_6140353.shtml",
-    "sourceName": "湖北省科学技术厅 · 通知公告",
-    "summary": "",
-    "deadlineEstimated": true
-  },
-  {
-    "id": "cw1k5tq95",
-    "type": "project",
-    "title": "2026年国家社会科学基金年度项目立项结果公布",
-    "org": "全国哲学社会科学工作办公室",
-    "region": "国家",
-    "level": "national",
-    "disciplines": [
-      "城乡规划",
-      "建筑",
-      "风景园林"
-    ],
-    "deadline": "",
-    "deadlineText": "通知发布日 2026年12月3日（截止日待核实）",
-    "publishedAt": "2026-12-03",
-    "sourceUrl": "http://www.nopss.gov.cn/n1/2026/1110/c431027-40831377.html",
-    "sourceName": "全国哲学社会科学工作办公室 · 通知公告",
-    "summary": "",
-    "deadlineEstimated": true
-  },
-  {
-    "id": "cw18vf5x9",
-    "type": "project",
-    "title": "关于开展山东省科技型中小企业创新能力提升工程项目2026年度绩效评价工作的通知",
-    "org": "山东省科学技术厅",
-    "region": "山东",
-    "level": "province",
-    "disciplines": [
-      "城乡规划",
-      "建筑",
-      "风景园林",
-      "环境设计",
-      "城市气候",
-      "环境健康"
-    ],
-    "deadline": "",
-    "deadlineText": "通知发布日 2026年12月3日（截止日待核实）",
-    "publishedAt": "2026-12-03",
-    "sourceUrl": "http://kjt.shandong.gov.cn/art/2026/11/30/art_13360_10337190.html",
-    "sourceName": "山东省科学技术厅 · 通知公告",
-    "summary": "",
-    "deadlineEstimated": true
-  },
-  {
-    "id": "cw1nhwoqg",
-    "type": "project",
-    "title": "关于发布2026年度“新一代信息通信技术创新”专项人工智能领域部分拟立项课题公示的通知",
-    "org": "北京市科学技术委员会",
-    "region": "北京",
-    "level": "province",
-    "disciplines": [
-      "城乡规划",
-      "建筑",
-      "风景园林",
-      "环境设计",
-      "城市气候",
-      "环境健康"
-    ],
-    "deadline": "",
-    "deadlineText": "通知发布日 2026年12月3日（截止日待核实）",
-    "publishedAt": "2026-12-03",
-    "sourceUrl": "https://kw.beijing.gov.cn/zwgk/tzgg/202612/t20261202_4962768.html",
-    "sourceName": "北京市科学技术委员会 · 通知公告",
     "summary": "",
     "deadlineEstimated": true
   }
