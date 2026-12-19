@@ -3,7 +3,7 @@
 // 截止日说明：泛研网条目带结构化截止日（官方通知收录）；其余条目只有发布日，
 //           deadline 为空走「日期待定」，待人工核实后再补精确日期。
 
-const UPDATED_AT = '2026-12-18'
+const UPDATED_AT = '2026-12-19'
 
 const ITEMS = [
   {
@@ -137,6 +137,22 @@ const ITEMS = [
     "deadlineText": "官方通知：发布 2026-12-17，截止 2026-12-31（泛研网收录，原文以官方为准）",
     "publishedAt": "2026-12-17",
     "sourceUrl": "https://www.funresearch.cn/grant/ODUxOGE5ZWUtOTdmOC00OWZjLTgzY2QtMjM3YzI0NjhjNDYx",
+    "sourceName": "泛研网",
+    "summary": "",
+    "deadlineEstimated": false
+  },
+  {
+    "id": "cw1f5y1c2",
+    "type": "project",
+    "title": "福建省科学技术厅关于开展2027年福建省科技特派团服务重点产业链专项项目申报工作的通知",
+    "org": "福建省科学技术厅",
+    "region": "福建省",
+    "level": "省级",
+    "disciplines": [],
+    "deadline": "2027-01-10",
+    "deadlineText": "官方通知：发布 2026-12-17，截止 2027-01-10（泛研网收录，原文以官方为准）",
+    "publishedAt": "2026-12-17",
+    "sourceUrl": "https://www.funresearch.cn/grant/MzJlNTI2MjItZDkyYi00ZmM1LTg2YmMtNjFiYTk1MTM0MTU5",
     "sourceName": "泛研网",
     "summary": "",
     "deadlineEstimated": false
@@ -700,22 +716,6 @@ const ITEMS = [
     "deadlineEstimated": false
   },
   {
-    "id": "cw15dzz74",
-    "type": "project",
-    "title": "关于申报2027年度河北省科协决策咨询调研课题的通知",
-    "org": "河北省科学技术协会",
-    "region": "河北省",
-    "level": "省级",
-    "disciplines": [],
-    "deadline": "2026-12-18",
-    "deadlineText": "官方通知：发布 2026-12-09，截止 2026-12-18（泛研网收录，原文以官方为准）",
-    "publishedAt": "2026-12-09",
-    "sourceUrl": "https://www.funresearch.cn/grant/NzM5ZDgxMjgtMzU3MC00ZjVkLTlmYjAtNzJkNTAxMWQ3OGI1",
-    "sourceName": "泛研网",
-    "summary": "",
-    "deadlineEstimated": false
-  },
-  {
     "id": "cwbiva70",
     "type": "project",
     "title": "关于申报2027年度湖南省社会科学普及项目的通知",
@@ -798,38 +798,6 @@ const ITEMS = [
     "deadlineEstimated": false
   },
   {
-    "id": "cw13mywdn",
-    "type": "project",
-    "title": "关于组织申报2026年鄂州市重点研发专项（高新领域）的通知",
-    "org": "鄂州市科学技术局",
-    "region": "湖北省",
-    "level": "省级",
-    "disciplines": [],
-    "deadline": "2026-12-18",
-    "deadlineText": "官方通知：发布 2026-12-08，截止 2026-12-18（泛研网收录，原文以官方为准）",
-    "publishedAt": "2026-12-08",
-    "sourceUrl": "https://www.funresearch.cn/grant/OTUyNWViMTAtMjIwOS00NTU2LWFjNWItYzRmZWY4ZmJjOTY0",
-    "sourceName": "泛研网",
-    "summary": "",
-    "deadlineEstimated": false
-  },
-  {
-    "id": "cwaz5vyc",
-    "type": "project",
-    "title": "关于组织申报2026年度鄂州市科技计划项目（农业与社会发展领域）的通知",
-    "org": "鄂州市科学技术局",
-    "region": "湖北省",
-    "level": "省级",
-    "disciplines": [],
-    "deadline": "2026-12-18",
-    "deadlineText": "官方通知：发布 2026-12-08，截止 2026-12-18（泛研网收录，原文以官方为准）",
-    "publishedAt": "2026-12-08",
-    "sourceUrl": "https://www.funresearch.cn/grant/YzBiNDA5YmYtZjM3My00ZTc3LThmZTEtYjRiZGMwMWYyNjRl",
-    "sourceName": "泛研网",
-    "summary": "",
-    "deadlineEstimated": false
-  },
-  {
     "id": "cwj31xgb",
     "type": "project",
     "title": "中国资源循环集团有限公司关于发布国家重点研发计划“资源循环利用”重点专项 2026年度公开竞争项目申报指南的通知",
@@ -873,22 +841,6 @@ const ITEMS = [
     "deadlineText": "官方通知：发布 2026-12-08，截止 2027-01-10（泛研网收录，原文以官方为准）",
     "publishedAt": "2026-12-08",
     "sourceUrl": "https://www.funresearch.cn/expert/Njk3ZjVkNmItY2NkMi00YmQxLWFiM2ItYjJjNGE0MjJiZjJh",
-    "sourceName": "泛研网",
-    "summary": "",
-    "deadlineEstimated": false
-  },
-  {
-    "id": "cw1nn86q3",
-    "type": "project",
-    "title": "习近平文化思想研究中心重庆市协同研究基地项目（2026年）申报公告",
-    "org": "习近平文化思想研究中心重庆市协同研究基地；重庆市社会科学规划办公室",
-    "region": "重庆市",
-    "level": "省级",
-    "disciplines": [],
-    "deadline": "2026-12-18",
-    "deadlineText": "官方通知：发布 2026-12-07，截止 2026-12-18（泛研网收录，原文以官方为准）",
-    "publishedAt": "2026-12-07",
-    "sourceUrl": "https://www.funresearch.cn/grant/ZTY3NDgyMjQtZDQ5MC00ZmU4LWE2NTQtZGUxYjliMjdhNDA0",
     "sourceName": "泛研网",
     "summary": "",
     "deadlineEstimated": false
@@ -1627,22 +1579,6 @@ const ITEMS = [
     "deadlineSnippet": "…荐单位推荐报送截止时间为11月30日24:00。推荐单位须在截止时间前组织完成审核，按限额择优确定推荐对象，并将正式"
   },
   {
-    "id": "cwzj0ag9",
-    "type": "project",
-    "title": "广东省卫生健康委关于申报2027年度广东省医学科研基金项目的通知",
-    "org": "广东省卫生健康委",
-    "region": "广东省",
-    "level": "省级",
-    "disciplines": [],
-    "deadline": "2026-12-18",
-    "deadlineText": "官方通知：发布 2026-11-25，截止 2026-12-18（泛研网收录，原文以官方为准）",
-    "publishedAt": "2026-11-25",
-    "sourceUrl": "https://www.funresearch.cn/grant/MjBjZjI3NDgtM2JmNy00ZjAzLWFkYjUtY2EwMDE4YWNmYjBj",
-    "sourceName": "泛研网",
-    "summary": "",
-    "deadlineEstimated": false
-  },
-  {
     "id": "cw1ugpgip",
     "type": "project",
     "title": "水利部关于发布国家重点研发计划“智慧水网”重点专项2026年度项目申报指南的通知",
@@ -1974,6 +1910,22 @@ const ITEMS = [
     "deadlineEstimated": false
   },
   {
+    "id": "cwy464lk",
+    "type": "project",
+    "title": "福建省科学技术厅关于征集科技专家库专家和开展在库专家信息更新工作的通知",
+    "org": "福建省科学技术厅",
+    "region": "福建省",
+    "level": "省级",
+    "disciplines": [],
+    "deadline": "2026-12-20",
+    "deadlineText": "官方通知：发布 2026-11-16，截止 2026-12-20（泛研网收录，原文以官方为准）",
+    "publishedAt": "2026-11-16",
+    "sourceUrl": "https://www.funresearch.cn/expert/Yzc4NTg5MzktOGZjMS00MzAxLTg5ZTktZDEwZWExNjc1YWMx",
+    "sourceName": "泛研网",
+    "summary": "",
+    "deadlineEstimated": false
+  },
+  {
     "id": "cw1jaqipd",
     "type": "project",
     "title": "关于发布“山西省地方高发病防治研究”省科技重大专项 2026年度申报指南的通知",
@@ -1985,22 +1937,6 @@ const ITEMS = [
     "deadlineText": "官方通知：发布 2026-11-13，截止 2026-12-25（泛研网收录，原文以官方为准）",
     "publishedAt": "2026-11-13",
     "sourceUrl": "https://www.funresearch.cn/grant/Yjc4YzJmNGYtYTNmNS00NzY1LWJlMjgtNmEzZDY1ZWMyNzFl",
-    "sourceName": "泛研网",
-    "summary": "",
-    "deadlineEstimated": false
-  },
-  {
-    "id": "cw1mf3co2",
-    "type": "project",
-    "title": "中国机械工业集团有限公司关于发布国家重点研发计划“关键基础件及制造工艺”重点专项2026年度公开竞争项目申报指南的通知",
-    "org": "中国机械工业集团有限公司",
-    "region": "国家",
-    "level": "国家级",
-    "disciplines": [],
-    "deadline": "2026-12-18",
-    "deadlineText": "官方通知：发布 2026-11-13，截止 2026-12-18（泛研网收录，原文以官方为准）",
-    "publishedAt": "2026-11-13",
-    "sourceUrl": "https://www.funresearch.cn/grant/M2UzMzBkYzQtOWYyNy00OGZmLWIyNzgtOGUwMzg2OGZkMmI2",
     "sourceName": "泛研网",
     "summary": "",
     "deadlineEstimated": false
@@ -2102,31 +2038,6 @@ const ITEMS = [
     "sourceName": "泛研网",
     "summary": "",
     "deadlineEstimated": false
-  },
-  {
-    "id": "cwk5st1l",
-    "type": "project",
-    "title": "关于组织申报国家重点研发计划“政府间国际科技创新合作”重点专项的通知",
-    "org": "贵州省科学技术厅",
-    "region": "贵州",
-    "level": "province",
-    "disciplines": [
-      "城乡规划",
-      "建筑",
-      "风景园林",
-      "环境设计",
-      "城市气候",
-      "环境健康"
-    ],
-    "deadline": "2026-12-18",
-    "deadlineText": "12月18日截止（原文摘录，请核对）",
-    "publishedAt": "2026-11-06",
-    "sourceUrl": "http://kjt.guizhou.gov.cn/xwzx/tzgg_73876/202611/t20261106_91082101.html",
-    "sourceName": "贵州省科学技术厅 · 通知公告",
-    "summary": "",
-    "deadlineEstimated": true,
-    "deadlineFrom": "detail",
-    "deadlineSnippet": "…0日8:00至2026年12月18日16:00。 请各申报单位在规定时间内通过国家科技管理信息系统公共服务平台（ht"
   },
   {
     "id": "cw1wli303",
@@ -2493,6 +2404,119 @@ const ITEMS = [
     "deadlineText": "通知发布日 2026年12月18日（截止日待核实）",
     "publishedAt": "2026-12-18",
     "sourceUrl": "http://kjt.shandong.gov.cn/art/2026/12/17/art_13360_10340210.html",
+    "sourceName": "山东省科学技术厅 · 通知公告",
+    "summary": "",
+    "deadlineEstimated": true
+  },
+  {
+    "id": "cw1kbpvyl",
+    "type": "talent",
+    "title": "关于对2026年度中国科技期刊卓越行动计划二期高起点新刊拟入选项目进行公示的通知",
+    "org": "中国科协",
+    "region": "国家",
+    "level": "national",
+    "disciplines": [
+      "城乡规划",
+      "建筑",
+      "环境科学",
+      "社会科学"
+    ],
+    "deadline": "",
+    "deadlineText": "通知发布日 2026年12月18日（截止日待核实）",
+    "publishedAt": "2026-12-18",
+    "sourceUrl": "https://www.cast.org.cn/xw/tzgg/KJCX/art/2026/art_a1e59c1e42b14e7e804e721e96cf8825.html",
+    "sourceName": "中国科协（青年人才托举）",
+    "summary": "",
+    "deadlineEstimated": true
+  },
+  {
+    "id": "cw4mx6ma",
+    "type": "project",
+    "title": "云南省科技厅关于2027年高原特色农业领域第二批科技计划拟立项项目的公示",
+    "org": "云南省科学技术厅",
+    "region": "云南",
+    "level": "province",
+    "disciplines": [
+      "城乡规划",
+      "建筑",
+      "风景园林",
+      "环境设计",
+      "城市气候",
+      "环境健康"
+    ],
+    "deadline": "",
+    "deadlineText": "通知发布日 2026年12月18日（截止日待核实）",
+    "publishedAt": "2026-12-18",
+    "sourceUrl": "https://kjt.yn.gov.cn/xwdt/tzgg/202612/t20261218_4400740.html",
+    "sourceName": "云南省科学技术厅 · 通知公告",
+    "summary": "",
+    "deadlineEstimated": true
+  },
+  {
+    "id": "cwiz1c4b",
+    "type": "project",
+    "title": "广东省科学技术厅关于发布广东省大型科研仪器开放共享清单（第三批）和开放共享服务单元清单（第二批）的通告",
+    "org": "广东省科学技术厅",
+    "region": "广东",
+    "level": "province",
+    "disciplines": [
+      "城乡规划",
+      "建筑",
+      "风景园林",
+      "环境设计",
+      "城市气候",
+      "环境健康"
+    ],
+    "deadline": "",
+    "deadlineText": "通知发布日 2026年12月18日（截止日待核实）",
+    "publishedAt": "2026-12-18",
+    "sourceUrl": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_4995527.html",
+    "sourceName": "广东省科学技术厅 · 通知公告",
+    "summary": "",
+    "deadlineEstimated": true
+  },
+  {
+    "id": "cw1hc5ti9",
+    "type": "project",
+    "title": "关于组织开展2026年山东省技术创新中心绩效评价工作的通知",
+    "org": "山东省科学技术厅",
+    "region": "山东",
+    "level": "province",
+    "disciplines": [
+      "城乡规划",
+      "建筑",
+      "风景园林",
+      "环境设计",
+      "城市气候",
+      "环境健康"
+    ],
+    "deadline": "",
+    "deadlineText": "通知发布日 2026年12月18日（截止日待核实）",
+    "publishedAt": "2026-12-18",
+    "sourceUrl": "http://kjt.shandong.gov.cn/art/2026/12/18/art_13360_10340490.html",
+    "sourceName": "山东省科学技术厅 · 通知公告",
+    "summary": "",
+    "deadlineEstimated": true
+  },
+  {
+    "id": "cw1v8y32z",
+    "type": "project",
+    "title": "关于科技云平台资金监管系统数据填报和资金监管有关工作的通知",
+    "org": "山东省科学技术厅",
+    "region": "山东",
+    "level": "province",
+    "disciplines": [
+      "城乡规划",
+      "建筑",
+      "风景园林",
+      "环境设计",
+      "城市气候",
+      "环境健康"
+    ],
+    "deadline": "",
+    "deadlineText": "通知发布日 2026年12月18日（截止日待核实）",
+    "publishedAt": "2026-12-18",
+    "sourceUrl": "http://kjt.shandong.gov.cn/art/2026/12/18/art_13360_10340430.html",
     "sourceName": "山东省科学技术厅 · 通知公告",
     "summary": "",
     "deadlineEstimated": true
