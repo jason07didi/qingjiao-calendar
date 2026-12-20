@@ -3,7 +3,7 @@
 // 截止日说明：泛研网条目带结构化截止日（官方通知收录）；其余条目只有发布日，
 //           deadline 为空走「日期待定」，待人工核实后再补精确日期。
 
-const UPDATED_AT = '2026-12-19'
+const UPDATED_AT = '2026-12-20'
 
 const ITEMS = [
   {
@@ -1230,6 +1230,31 @@ const ITEMS = [
     "deadlineEstimated": false
   },
   {
+    "id": "cw1twmtm6",
+    "type": "project",
+    "title": "中国工程科技发展战略宁夏研究院关于发布2027年战略咨询研究项目申报指南的通知",
+    "org": "宁夏回族自治区科学技术厅",
+    "region": "宁夏",
+    "level": "province",
+    "disciplines": [
+      "城乡规划",
+      "建筑",
+      "风景园林",
+      "环境设计",
+      "城市气候",
+      "环境健康"
+    ],
+    "deadline": "2026-12-07",
+    "deadlineText": "12月7日截止（原文摘录，请核对）",
+    "publishedAt": "2026-12-01",
+    "sourceUrl": "https://kjt.nx.gov.cn/kjdt/tzgg/202612/t20261201_5423488.html",
+    "sourceName": "宁夏回族自治区科学技术厅 · 通知公告",
+    "summary": "",
+    "deadlineEstimated": true,
+    "deadlineFrom": "detail",
+    "deadlineSnippet": "…6年12月1日至2026年12月7日。 （三）咨询电话。 指南及申报政策请咨询宁夏研究院秘书处，联系电话:0951—"
+  },
+  {
     "id": "cwk6n0q3",
     "type": "project",
     "title": "云南省科技厅关于征集应用技术类科技成果的通知",
@@ -1634,6 +1659,31 @@ const ITEMS = [
     "deadlineEstimated": true,
     "deadlineFrom": "detail",
     "deadlineSnippet": "…年11月11日8:00至12月30日16:00。技术咨询电话:010-58882999（中继线），技术咨询邮箱:pr"
+  },
+  {
+    "id": "cw1byrq7c",
+    "type": "project",
+    "title": "中国工程科技发展战略宁夏研究院关于征集2027年科技行项目的通知",
+    "org": "宁夏回族自治区科学技术厅",
+    "region": "宁夏",
+    "level": "province",
+    "disciplines": [
+      "城乡规划",
+      "建筑",
+      "风景园林",
+      "环境设计",
+      "城市气候",
+      "环境健康"
+    ],
+    "deadline": "2026-11-22",
+    "deadlineText": "11月22日截止（原文摘录，请核对）",
+    "publishedAt": "2026-11-20",
+    "sourceUrl": "https://kjt.nx.gov.cn/kjdt/tzgg/202611/t20261116_5400429.html",
+    "sourceName": "宁夏回族自治区科学技术厅 · 通知公告",
+    "summary": "",
+    "deadlineEstimated": true,
+    "deadlineFrom": "detail",
+    "deadlineSnippet": "…。推荐表请于2026年11月22日前发送至工作邮箱（邮箱号:nxyjy20180719@163.com）。 （二）咨"
   },
   {
     "id": "cw1bqwa1y",
@@ -2386,28 +2436,6 @@ const ITEMS = [
     "deadlineSnippet": "…序 （一）请于2026年10月8日前向国家自然科学基金委员会管理科学部提交重大非共识项目立项建议，逾期提交或材料不全"
   },
   {
-    "id": "cw1uuulhm",
-    "type": "project",
-    "title": "关于征集2024-2025年度国家社科基金中华学术外译项目选题的通知",
-    "org": "全国哲学社会科学工作办公室",
-    "region": "国家",
-    "level": "national",
-    "disciplines": [
-      "城乡规划",
-      "建筑",
-      "风景园林"
-    ],
-    "deadline": "2026-09-10",
-    "deadlineText": "9月10日截止（原文摘录，请核对）",
-    "publishedAt": "2026-09-10",
-    "sourceUrl": "http://www.nopss.gov.cn/n1/2024/0819/c431031-40301684.html",
-    "sourceName": "全国哲学社会科学工作办公室 · 通知公告",
-    "summary": "",
-    "deadlineEstimated": true,
-    "deadlineFrom": "detail",
-    "deadlineSnippet": "…征集系统从8月26日至9月10日开放，在此期间各单位和专家学者可登陆该平台的“选题征集”板块，以实名信息注册登录，按"
-  },
-  {
     "id": "cwiz1c4b",
     "type": "project",
     "title": "广东省科学技术厅关于发布广东省大型科研仪器开放共享清单（第三批）和开放共享服务单元清单（第二批）的通告",
@@ -2540,29 +2568,6 @@ const ITEMS = [
     "publishedAt": "2026-12-18",
     "sourceUrl": "https://kxjst.jiangsu.gov.cn/art/2026/12/18/art_82540_11876830.html",
     "sourceName": "江苏省科学技术厅 · 通知公告",
-    "summary": "",
-    "deadlineEstimated": true
-  },
-  {
-    "id": "cw1hc5ti9",
-    "type": "project",
-    "title": "关于组织开展2026年山东省技术创新中心绩效评价工作的通知",
-    "org": "山东省科学技术厅",
-    "region": "山东",
-    "level": "province",
-    "disciplines": [
-      "城乡规划",
-      "建筑",
-      "风景园林",
-      "环境设计",
-      "城市气候",
-      "环境健康"
-    ],
-    "deadline": "",
-    "deadlineText": "通知发布日 2026年12月18日（截止日待核实）",
-    "publishedAt": "2026-12-18",
-    "sourceUrl": "http://kjt.shandong.gov.cn/art/2026/12/18/art_13360_10340490.html",
-    "sourceName": "山东省科学技术厅 · 通知公告",
     "summary": "",
     "deadlineEstimated": true
   }
