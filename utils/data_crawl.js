@@ -7,6 +7,22 @@ const UPDATED_AT = '2026-12-23'
 
 const ITEMS = [
   {
+    "id": "cw195r7iu",
+    "type": "project",
+    "title": "山西省科学技术厅关于征集2027年度能源领域科技攻关需求建议的通知",
+    "org": "山西省科学技术厅",
+    "region": "山西省",
+    "level": "省级",
+    "disciplines": [],
+    "deadline": "2027-01-12",
+    "deadlineText": "官方通知：发布 2026-12-23，截止 2027-01-12（泛研网收录，原文以官方为准）",
+    "publishedAt": "2026-12-23",
+    "sourceUrl": "https://www.funresearch.cn/grant/NGVhZTBmZWMtMzM1Ni00NzU5LTk1NDAtMjY4NTk0YjRkYWM3",
+    "sourceName": "泛研网",
+    "summary": "",
+    "deadlineEstimated": false
+  },
+  {
     "id": "cwdjev3s",
     "type": "project",
     "title": "国家卫生健康委科教司关于公开征集创新药物研发国家科技重大专项2028年度立项建议的通知",
@@ -18,22 +34,6 @@ const ITEMS = [
     "deadlineText": "官方通知：发布 2026-12-22，截止 2026-12-31（泛研网收录，原文以官方为准）",
     "publishedAt": "2026-12-22",
     "sourceUrl": "https://www.funresearch.cn/grant/YmQwYWNjOTItNzgwMC00ZTA2LTgxYWYtZTQxNDU2YTA3ZDY5",
-    "sourceName": "泛研网",
-    "summary": "",
-    "deadlineEstimated": false
-  },
-  {
-    "id": "cw1oxw9dk",
-    "type": "project",
-    "title": "福建省科学技术厅福建省市场监督管理局关于组织申报2026年度福建省市场监管领域科技创新联合资金项目的通知",
-    "org": "福建省科学技术厅；福建省市场监督管理局",
-    "region": "福建省",
-    "level": "省级",
-    "disciplines": [],
-    "deadline": "2026-12-30",
-    "deadlineText": "官方通知：发布 2026-12-22，截止 2026-12-30（泛研网收录，原文以官方为准）",
-    "publishedAt": "2026-12-22",
-    "sourceUrl": "https://www.funresearch.cn/grant/MWRhMzQ4NGQtNDM3Zi00ZDY3LTliMjgtMGFhOThiMjViYjdi",
     "sourceName": "泛研网",
     "summary": "",
     "deadlineEstimated": false
@@ -425,22 +425,6 @@ const ITEMS = [
     "deadlineEstimated": false
   },
   {
-    "id": "cw16qut1g",
-    "type": "project",
-    "title": "四川省科学技术厅关于进一步征集2027年度农业、绿色建材产业链科技攻关需求的通知",
-    "org": "四川省科学技术厅",
-    "region": "四川省",
-    "level": "省级",
-    "disciplines": [],
-    "deadline": "2026-12-30",
-    "deadlineText": "官方通知：发布 2026-12-17，截止 2026-12-30（泛研网收录，原文以官方为准）",
-    "publishedAt": "2026-12-17",
-    "sourceUrl": "https://www.funresearch.cn/grant/MmRhMzg3MmYtNjI4MS00YzhmLTg3NzMtNTVlZTNiYjliNTA2",
-    "sourceName": "泛研网",
-    "summary": "",
-    "deadlineEstimated": false
-  },
-  {
     "id": "cw2jkyml",
     "type": "project",
     "title": "“研究阐释党的二十届五中全会精神”福建省社科基金专项项目申报公告",
@@ -452,6 +436,22 @@ const ITEMS = [
     "deadlineText": "官方通知：发布 2026-12-17，截止 2026-12-31（泛研网收录，原文以官方为准）",
     "publishedAt": "2026-12-17",
     "sourceUrl": "https://www.funresearch.cn/grant/ODUxOGE5ZWUtOTdmOC00OWZjLTgzY2QtMjM3YzI0NjhjNDYx",
+    "sourceName": "泛研网",
+    "summary": "",
+    "deadlineEstimated": false
+  },
+  {
+    "id": "cw16qut1g",
+    "type": "project",
+    "title": "四川省科学技术厅关于进一步征集2027年度农业、绿色建材产业链科技攻关需求的通知",
+    "org": "四川省科学技术厅",
+    "region": "四川省",
+    "level": "省级",
+    "disciplines": [],
+    "deadline": "2026-12-30",
+    "deadlineText": "官方通知：发布 2026-12-17，截止 2026-12-30（泛研网收录，原文以官方为准）",
+    "publishedAt": "2026-12-17",
+    "sourceUrl": "https://www.funresearch.cn/grant/MmRhMzg3MmYtNjI4MS00YzhmLTg3NzMtNTVlZTNiYjliNTA2",
     "sourceName": "泛研网",
     "summary": "",
     "deadlineEstimated": false
@@ -1412,31 +1412,6 @@ const ITEMS = [
     "deadlineEstimated": false
   },
   {
-    "id": "cw1twmtm6",
-    "type": "project",
-    "title": "中国工程科技发展战略宁夏研究院关于发布2027年战略咨询研究项目申报指南的通知",
-    "org": "宁夏回族自治区科学技术厅",
-    "region": "宁夏",
-    "level": "province",
-    "disciplines": [
-      "城乡规划",
-      "建筑",
-      "风景园林",
-      "环境设计",
-      "城市气候",
-      "环境健康"
-    ],
-    "deadline": "2026-12-07",
-    "deadlineText": "12月7日截止（原文摘录，请核对）",
-    "publishedAt": "2026-12-01",
-    "sourceUrl": "https://kjt.nx.gov.cn/kjdt/tzgg/202612/t20261201_5423488.html",
-    "sourceName": "宁夏回族自治区科学技术厅 · 通知公告",
-    "summary": "",
-    "deadlineEstimated": true,
-    "deadlineFrom": "detail",
-    "deadlineSnippet": "…6年12月1日至2026年12月7日。 （三）咨询电话。 指南及申报政策请咨询宁夏研究院秘书处，联系电话:0951—"
-  },
-  {
     "id": "cw1a5bfwu",
     "type": "project",
     "title": "厦门市科学技术局关于发布2027年度厦门市自然科学基金项目（中央引导地方科技发展资金项目）申报指南的通知",
@@ -1790,31 +1765,6 @@ const ITEMS = [
     "deadlineEstimated": true,
     "deadlineFrom": "detail",
     "deadlineSnippet": "…报书网上填报工作，并于12月31日前同我厅联系，省科技厅将对项目申报材料进行审核，对符合要求的项目予以推荐。 联 系"
-  },
-  {
-    "id": "cw1byrq7c",
-    "type": "project",
-    "title": "中国工程科技发展战略宁夏研究院关于征集2027年科技行项目的通知",
-    "org": "宁夏回族自治区科学技术厅",
-    "region": "宁夏",
-    "level": "province",
-    "disciplines": [
-      "城乡规划",
-      "建筑",
-      "风景园林",
-      "环境设计",
-      "城市气候",
-      "环境健康"
-    ],
-    "deadline": "2026-11-22",
-    "deadlineText": "11月22日截止（原文摘录，请核对）",
-    "publishedAt": "2026-11-20",
-    "sourceUrl": "https://kjt.nx.gov.cn/kjdt/tzgg/202611/t20261116_5400429.html",
-    "sourceName": "宁夏回族自治区科学技术厅 · 通知公告",
-    "summary": "",
-    "deadlineEstimated": true,
-    "deadlineFrom": "detail",
-    "deadlineSnippet": "…。推荐表请于2026年11月22日前发送至工作邮箱（邮箱号:nxyjy20180719@163.com）。 （二）咨"
   },
   {
     "id": "cw14hq81z",
@@ -2485,11 +2435,11 @@ const ITEMS = [
     "deadlineSnippet": "… （一）请于2026年10月10日前向国家自然科学基金委员会医学科学部提交重大非共识项目立项建议书（附件1）和重大非"
   },
   {
-    "id": "cw1ucgj8b",
+    "id": "cwrp39v7",
     "type": "project",
-    "title": "福建省科学技术厅 福建社会科学院关于下达2026年福建省创新战略研究联合项目计划和经费的通知",
-    "org": "福建省科学技术厅",
-    "region": "福建",
+    "title": "关于转发国家重点研发计划“中医药关键技术装备”重点专项2026年度项目申报指南的通知",
+    "org": "江苏省科学技术厅",
+    "region": "江苏",
     "level": "province",
     "disciplines": [
       "城乡规划",
@@ -2500,19 +2450,19 @@ const ITEMS = [
       "环境健康"
     ],
     "deadline": "",
-    "deadlineText": "通知发布日 2026年12月22日（截止日待核实）",
-    "publishedAt": "2026-12-22",
-    "sourceUrl": "http://kjt.fujian.gov.cn/xxgk/tzgg/202612/t20261222_7270870.htm",
-    "sourceName": "福建省科学技术厅 · 通知公告",
+    "deadlineText": "通知发布日 2026年12月23日（截止日待核实）",
+    "publishedAt": "2026-12-23",
+    "sourceUrl": "https://kxjst.jiangsu.gov.cn/art/2026/12/23/art_82540_11878618.html",
+    "sourceName": "江苏省科学技术厅 · 通知公告",
     "summary": "",
     "deadlineEstimated": true
   },
   {
-    "id": "cwalytcd",
+    "id": "cwogl8jy",
     "type": "project",
-    "title": "关于组织申报国家重点研发计划“地球观测与导航”“可再生能源”2个重点专项2026年度项目的通知",
-    "org": "贵州省科学技术厅",
-    "region": "贵州",
+    "title": "关于转发“十五五”国家重点研发计划“可再生能源”重点专项2026年度项目申报指南的通知",
+    "org": "江苏省科学技术厅",
+    "region": "江苏",
     "level": "province",
     "disciplines": [
       "城乡规划",
@@ -2523,10 +2473,56 @@ const ITEMS = [
       "环境健康"
     ],
     "deadline": "",
-    "deadlineText": "通知发布日 2026年12月22日（截止日待核实）",
-    "publishedAt": "2026-12-22",
-    "sourceUrl": "http://kjt.guizhou.gov.cn/xwzx/tzgg_73876/202612/t20261221_91223523.html",
-    "sourceName": "贵州省科学技术厅 · 通知公告",
+    "deadlineText": "通知发布日 2026年12月23日（截止日待核实）",
+    "publishedAt": "2026-12-23",
+    "sourceUrl": "https://kxjst.jiangsu.gov.cn/art/2026/12/23/art_82540_11878613.html",
+    "sourceName": "江苏省科学技术厅 · 通知公告",
+    "summary": "",
+    "deadlineEstimated": true
+  },
+  {
+    "id": "cwmiotd7",
+    "type": "project",
+    "title": "关于转发国家重点研发计划“前沿卫星互联网”重点专项2026年度公开竞争、定向择优项目申报指南的通...",
+    "org": "江苏省科学技术厅",
+    "region": "江苏",
+    "level": "province",
+    "disciplines": [
+      "城乡规划",
+      "建筑",
+      "风景园林",
+      "环境设计",
+      "城市气候",
+      "环境健康"
+    ],
+    "deadline": "",
+    "deadlineText": "通知发布日 2026年12月23日（截止日待核实）",
+    "publishedAt": "2026-12-23",
+    "sourceUrl": "https://kxjst.jiangsu.gov.cn/art/2026/12/23/art_82540_11878610.html",
+    "sourceName": "江苏省科学技术厅 · 通知公告",
+    "summary": "",
+    "deadlineEstimated": true
+  },
+  {
+    "id": "cwdt1d3i",
+    "type": "project",
+    "title": "江苏省科学技术厅 江苏省财政厅关于印发《江苏省基础研究计划联合基金管理办法（试行）》的通知",
+    "org": "江苏省科学技术厅",
+    "region": "江苏",
+    "level": "province",
+    "disciplines": [
+      "城乡规划",
+      "建筑",
+      "风景园林",
+      "环境设计",
+      "城市气候",
+      "环境健康"
+    ],
+    "deadline": "",
+    "deadlineText": "通知发布日 2026年12月23日（截止日待核实）",
+    "publishedAt": "2026-12-23",
+    "sourceUrl": "https://kxjst.jiangsu.gov.cn/art/2026/12/21/art_82540_11877706.html",
+    "sourceName": "江苏省科学技术厅 · 通知公告",
     "summary": "",
     "deadlineEstimated": true
   }
