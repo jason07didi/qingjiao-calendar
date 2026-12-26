@@ -2195,6 +2195,31 @@ const ITEMS = [
     "deadlineEstimated": false
   },
   {
+    "id": "cw1dfi8hp",
+    "type": "project",
+    "title": "关于征集2027年度自治区专家顾问团决策研究选题的通知",
+    "org": "新疆维吾尔自治区科学技术厅",
+    "region": "新疆",
+    "level": "province",
+    "disciplines": [
+      "城乡规划",
+      "建筑",
+      "风景园林",
+      "环境设计",
+      "城市气候",
+      "环境健康"
+    ],
+    "deadline": "2026-12-10",
+    "deadlineText": "12月10日截止（原文摘录，请核对）",
+    "publishedAt": "2026-11-13",
+    "sourceUrl": "https://kjt.xinjiang.gov.cn/kjt/c100264/202611/97e40be2a6bb4ef3bd9f0905e7333e02.shtml",
+    "sourceName": "新疆维吾尔自治区科学技术厅 · 通知通告",
+    "summary": "",
+    "deadlineEstimated": true,
+    "deadlineFrom": "detail",
+    "deadlineSnippet": "…盖章扫描件于2026年12月10日前发送邮箱649462968@qq.com。 联系人:庄庆庆0991-368350"
+  },
+  {
     "id": "cw1awwob5",
     "type": "project",
     "title": "海南省发展和改革委员会关于海南省2027年重大项目申报工作的补充通知",
@@ -2291,6 +2316,31 @@ const ITEMS = [
     "sourceName": "泛研网",
     "summary": "",
     "deadlineEstimated": false
+  },
+  {
+    "id": "cw1kdj2jy",
+    "type": "project",
+    "title": "关于开展国家科技专家库专家征集和推荐工作的通知",
+    "org": "新疆维吾尔自治区科学技术厅",
+    "region": "新疆",
+    "level": "province",
+    "disciplines": [
+      "城乡规划",
+      "建筑",
+      "风景园林",
+      "环境设计",
+      "城市气候",
+      "环境健康"
+    ],
+    "deadline": "2026-11-16",
+    "deadlineText": "11月16日截止（原文摘录，请核对）",
+    "publishedAt": "2026-11-09",
+    "sourceUrl": "https://kjt.xinjiang.gov.cn/kjt/c100264/202611/f2636418acdc43578131c506e761b436.shtml",
+    "sourceName": "新疆维吾尔自治区科学技术厅 · 通知通告",
+    "summary": "",
+    "deadlineEstimated": true,
+    "deadlineFrom": "detail",
+    "deadlineSnippet": "… 2026 年 11 月 16 日前 ， 将 加盖单位公章的汇总表 扫描件和电子版发送到指定邮箱（ 15271528"
   },
   {
     "id": "cw1wli303",
@@ -2461,47 +2511,6 @@ const ITEMS = [
     "deadlineText": "官方通知：发布 2026-10-30，截止 2026-12-31（泛研网收录，原文以官方为准）",
     "publishedAt": "2026-10-30",
     "sourceUrl": "https://www.funresearch.cn/expert/NTI5YTVjNDEtMjZlYS00MjJiLTljNjUtMzQ4NTA4MTllMTk4",
-    "sourceName": "泛研网",
-    "summary": "",
-    "deadlineEstimated": false
-  },
-  {
-    "id": "cw1xhbi5e",
-    "type": "project",
-    "title": "国家自然科学基金委员会与国际应用系统分析学会2027年暑期青年科学家项目开放申请通知",
-    "org": "国家自然科学基金委员会",
-    "region": "国家",
-    "level": "national",
-    "disciplines": [
-      "城乡规划",
-      "建筑",
-      "环境科学",
-      "生态学",
-      "遥感",
-      "地理学"
-    ],
-    "deadline": "2027-01-10",
-    "deadlineText": "1月10日截止（原文摘录，请核对）",
-    "publishedAt": "2026-10-28",
-    "sourceUrl": "https://www.nsfc.gov.cn/p1/3381/2824/144767.html",
-    "sourceName": "国家自然科学基金委（项目指南）",
-    "summary": "",
-    "deadlineEstimated": true,
-    "deadlineFrom": "detail",
-    "deadlineSnippet": "…。申请截止时间为2027年1月10日（中欧时间，UTC+1）。 IIASA将于11月线上举办 YSSP 项目及申请流"
-  },
-  {
-    "id": "cwicbw43",
-    "type": "project",
-    "title": "关于申报2027年中国钢铁工业协会中国金属学会冶金科学技术奖的通知",
-    "org": "中国金属学会",
-    "region": "国家",
-    "level": "国家级",
-    "disciplines": [],
-    "deadline": "2027-01-11",
-    "deadlineText": "官方通知：发布 2026-10-23，截止 2027-01-11（泛研网收录，原文以官方为准）",
-    "publishedAt": "2026-10-23",
-    "sourceUrl": "https://www.funresearch.cn/award/ZTdlOTlhMzgtNmY5Yy00NGYxLThhN2YtZjkyMTQ4ZDU3NDYz",
     "sourceName": "泛研网",
     "summary": "",
     "deadlineEstimated": false
