@@ -3,7 +3,7 @@
 // 截止日说明：泛研网条目带结构化截止日（官方通知收录）；其余条目只有发布日，
 //           deadline 为空走「日期待定」，待人工核实后再补精确日期。
 
-const UPDATED_AT = '2026-12-28'
+const UPDATED_AT = '2026-12-29'
 
 const ITEMS = [
   {
@@ -1117,22 +1117,6 @@ const ITEMS = [
     "deadlineEstimated": false
   },
   {
-    "id": "cwwirmgi",
-    "type": "project",
-    "title": "自然资源部京津冀城市群地下空间智能探测与装备重点实验室2026年度第二批开放基金课题申请指南",
-    "org": "自然资源部京津冀城市群地下空间智能探测与装备重点实验室",
-    "region": "河北省",
-    "level": "省级",
-    "disciplines": [],
-    "deadline": "2026-12-28",
-    "deadlineText": "官方通知：发布 2026-12-11，截止 2026-12-28（泛研网收录，原文以官方为准）",
-    "publishedAt": "2026-12-11",
-    "sourceUrl": "https://www.funresearch.cn/grant/NDJhNjVhMmMtYmYzMC00MDZiLWJmYTctYzVlZmQxZTJlN2U2",
-    "sourceName": "泛研网",
-    "summary": "",
-    "deadlineEstimated": false
-  },
-  {
     "id": "cwrlibv4",
     "type": "project",
     "title": "云南省科技厅关于征集科技安全领域重大关键核心技术需求的通知",
@@ -2079,6 +2063,56 @@ const ITEMS = [
     "deadlineSnippet": "…年11月11日8:00至12月30日16:00。技术咨询电话:010-58882999（中继线），技术咨询邮箱:pr"
   },
   {
+    "id": "cw14hq81z",
+    "type": "project",
+    "title": "关于征集“国家自然科学基金民营企业创新发展联合基金（智元创新）”2027年度项目指...",
+    "org": "国家自然科学基金委员会",
+    "region": "国家",
+    "level": "national",
+    "disciplines": [
+      "城乡规划",
+      "建筑",
+      "环境科学",
+      "生态学",
+      "遥感",
+      "地理学"
+    ],
+    "deadline": "2026-11-29",
+    "deadlineText": "11月29日截止（原文摘录，请核对）",
+    "publishedAt": "2026-11-18",
+    "sourceUrl": "https://www.nsfc.gov.cn/p1/3381/2822/145998.html",
+    "sourceName": "国家自然科学基金委（通知通告）",
+    "summary": "",
+    "deadlineEstimated": true,
+    "deadlineFrom": "detail",
+    "deadlineSnippet": "…交方式 请于2026年11月29日前通过电子邮件将“指南建议表”电子版（见附件）发至联系人邮箱，附件名/邮件名按照“"
+  },
+  {
+    "id": "cw1ursham",
+    "type": "project",
+    "title": "关于国家重点研发计划“人工智能的数理基础” 重点专项公开征集 2027 年度项目指南...",
+    "org": "国家自然科学基金委员会",
+    "region": "国家",
+    "level": "national",
+    "disciplines": [
+      "城乡规划",
+      "建筑",
+      "环境科学",
+      "生态学",
+      "遥感",
+      "地理学"
+    ],
+    "deadline": "2026-11-30",
+    "deadlineText": "11月30日截止（原文摘录，请核对）",
+    "publishedAt": "2026-11-18",
+    "sourceUrl": "https://www.nsfc.gov.cn/p1/3381/2822/146000.html",
+    "sourceName": "国家自然科学基金委（通知通告）",
+    "summary": "",
+    "deadlineEstimated": true,
+    "deadlineFrom": "detail",
+    "deadlineSnippet": "… 11 月 30 日 16:00 前（以电邮发出时间和寄出邮戳时间为准）向自然科学基金委交叉科学部提交指南建议书（模"
+  },
+  {
     "id": "cwmxttrk",
     "type": "project",
     "title": "关于开展2026年度长治市科技重点研发计划项目申报工作的通知",
@@ -2214,6 +2248,31 @@ const ITEMS = [
     "sourceName": "泛研网",
     "summary": "",
     "deadlineEstimated": false
+  },
+  {
+    "id": "cw1dfi8hp",
+    "type": "project",
+    "title": "关于征集2027年度自治区专家顾问团决策研究选题的通知",
+    "org": "新疆维吾尔自治区科学技术厅",
+    "region": "新疆",
+    "level": "province",
+    "disciplines": [
+      "城乡规划",
+      "建筑",
+      "风景园林",
+      "环境设计",
+      "城市气候",
+      "环境健康"
+    ],
+    "deadline": "2026-12-10",
+    "deadlineText": "12月10日截止（原文摘录，请核对）",
+    "publishedAt": "2026-11-13",
+    "sourceUrl": "https://kjt.xinjiang.gov.cn/kjt/c100264/202611/97e40be2a6bb4ef3bd9f0905e7333e02.shtml",
+    "sourceName": "新疆维吾尔自治区科学技术厅 · 通知通告",
+    "summary": "",
+    "deadlineEstimated": true,
+    "deadlineFrom": "detail",
+    "deadlineSnippet": "…盖章扫描件于2026年12月10日前发送邮箱649462968@qq.com。 联系人:庄庆庆0991-368350"
   },
   {
     "id": "cw1awwob5",
@@ -2396,25 +2455,9 @@ const ITEMS = [
     "deadlineEstimated": false
   },
   {
-    "id": "cw2ouf4c",
+    "id": "cwruci8q",
     "type": "project",
-    "title": "关于征集长江技术经济学会专家库专家的通知",
-    "org": "长江技术经济学会",
-    "region": "湖北省",
-    "level": "省级",
-    "disciplines": [],
-    "deadline": "2026-12-31",
-    "deadlineText": "官方通知：发布 2026-10-30，截止 2026-12-31（泛研网收录，原文以官方为准）",
-    "publishedAt": "2026-10-30",
-    "sourceUrl": "https://www.funresearch.cn/expert/NTI5YTVjNDEtMjZlYS00MjJiLTljNjUtMzQ4NTA4MTllMTk4",
-    "sourceName": "泛研网",
-    "summary": "",
-    "deadlineEstimated": false
-  },
-  {
-    "id": "cw1xhbi5e",
-    "type": "project",
-    "title": "国家自然科学基金委员会与国际应用系统分析学会2027年暑期青年科学家项目开放申请通知",
+    "title": "关于征集“集成芯片前沿技术科学基础”重大研究计划2027年度项目指南建议的通告",
     "org": "国家自然科学基金委员会",
     "region": "国家",
     "level": "national",
@@ -2426,40 +2469,15 @@ const ITEMS = [
       "遥感",
       "地理学"
     ],
-    "deadline": "2027-01-10",
-    "deadlineText": "1月10日截止（原文摘录，请核对）",
-    "publishedAt": "2026-10-28",
-    "sourceUrl": "https://www.nsfc.gov.cn/p1/3381/2824/144767.html",
-    "sourceName": "国家自然科学基金委（项目指南）",
+    "deadline": "2026-11-15",
+    "deadlineText": "11月15日截止（原文摘录，请核对）",
+    "publishedAt": "2026-11-03",
+    "sourceUrl": "https://www.nsfc.gov.cn/p1/3381/2822/145139.html",
+    "sourceName": "国家自然科学基金委（通知通告）",
     "summary": "",
     "deadlineEstimated": true,
     "deadlineFrom": "detail",
-    "deadlineSnippet": "…。申请截止时间为2027年1月10日（中欧时间，UTC+1）。 IIASA将于11月线上举办 YSSP 项目及申请流"
-  },
-  {
-    "id": "cwzmv89k",
-    "type": "project",
-    "title": "关于征集2028年度自治区自然科学基金重点项目指南建议的通知",
-    "org": "新疆维吾尔自治区科学技术厅",
-    "region": "新疆",
-    "level": "province",
-    "disciplines": [
-      "城乡规划",
-      "建筑",
-      "风景园林",
-      "环境设计",
-      "城市气候",
-      "环境健康"
-    ],
-    "deadline": "2026-11-16",
-    "deadlineText": "11月16日截止（原文摘录，请核对）",
-    "publishedAt": "2026-10-26",
-    "sourceUrl": "https://kjt.xinjiang.gov.cn/kjt/c100264/202610/472131a7f2b74a20a0c732a0d69145fd.shtml",
-    "sourceName": "新疆维吾尔自治区科学技术厅 · 通知通告",
-    "summary": "",
-    "deadlineEstimated": true,
-    "deadlineFrom": "detail",
-    "deadlineSnippet": "…各推荐单位于2026年11月16日前，将2028年自治区自然科学基金重点项目指南建议表电子版、扫描件（加盖单位公章）"
+    "deadlineSnippet": "…交方式 请于2026年11月15日前通过Email将“指南建议表”电子版（见附件）发至联系人邮箱，附件名/邮件名按照"
   }
 ]
 
