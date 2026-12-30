@@ -306,31 +306,6 @@ const ITEMS = [
     "deadlineEstimated": false
   },
   {
-    "id": "cwmm2ppe",
-    "type": "project",
-    "title": "关于做好国家重点研发计划“科技基础条件自主保障能力提升”重点专项2026年度项目申报工作的通知",
-    "org": "吉林省科学技术厅",
-    "region": "吉林",
-    "level": "province",
-    "disciplines": [
-      "城乡规划",
-      "建筑",
-      "风景园林",
-      "环境设计",
-      "城市气候",
-      "环境健康"
-    ],
-    "deadline": "2027-01-05",
-    "deadlineText": "1月5日截止（原文摘录，请核对）",
-    "publishedAt": "2026-12-25",
-    "sourceUrl": "https://kjt.jl.gov.cn/xwzx/tzgg/202612/t20261225_3697739.html",
-    "sourceName": "吉林省科学技术厅 · 通知公告",
-    "summary": "",
-    "deadlineEstimated": true,
-    "deadlineFrom": "detail",
-    "deadlineSnippet": "…报书的受理时间截至2027年1月5日16:00。请各有关单位按照规定时间完成申报书网上填报工作，并及时同我厅联系，省"
-  },
-  {
     "id": "cwyyaj7w",
     "type": "project",
     "title": "中国电子学会关于征集2027年度决策咨询重点选题的通知",
@@ -2294,6 +2269,52 @@ const ITEMS = [
     "deadlineSnippet": "…于2026年10月31日17:00前将最终申报材料报送至项目申报邮箱，逾期不予受理。 （五）受理流程 1.形式审查:"
   },
   {
+    "id": "cw1kti0yp",
+    "type": "project",
+    "title": "2027年度国家自然科学基金委员会与香港研究资助局联合科研资助基金合作研究项目指南",
+    "org": "国家自然科学基金委员会",
+    "region": "国家",
+    "level": "national",
+    "disciplines": [
+      "城乡规划",
+      "建筑",
+      "环境科学",
+      "生态学",
+      "遥感",
+      "地理学"
+    ],
+    "deadline": "",
+    "deadlineText": "通知发布日 2026年12月30日（截止日待核实）",
+    "publishedAt": "2026-12-30",
+    "sourceUrl": "https://www.nsfc.gov.cn/p1/3381/2824/148591.html",
+    "sourceName": "国家自然科学基金委（项目指南）",
+    "summary": "",
+    "deadlineEstimated": true
+  },
+  {
+    "id": "cw1ijs3z6",
+    "type": "project",
+    "title": "2027年度国家自然科学基金委员会与澳门科学技术发展基金联合科研资助基金合作研究项...",
+    "org": "国家自然科学基金委员会",
+    "region": "国家",
+    "level": "national",
+    "disciplines": [
+      "城乡规划",
+      "建筑",
+      "环境科学",
+      "生态学",
+      "遥感",
+      "地理学"
+    ],
+    "deadline": "",
+    "deadlineText": "通知发布日 2026年12月30日（截止日待核实）",
+    "publishedAt": "2026-12-30",
+    "sourceUrl": "https://www.nsfc.gov.cn/p1/3381/2824/148529.html",
+    "sourceName": "国家自然科学基金委（项目指南）",
+    "summary": "",
+    "deadlineEstimated": true
+  },
+  {
     "id": "cw1a6u50j",
     "type": "talent",
     "title": "关于下达2026年度中国科技期刊卓越行动计划二期高起点新刊入选项目的通知",
@@ -2311,6 +2332,52 @@ const ITEMS = [
     "publishedAt": "2026-12-30",
     "sourceUrl": "https://www.cast.org.cn/xw/tzgg/KJCX/art/2026/art_7bdc7a60453b4dd89fec7368b188634b.html",
     "sourceName": "中国科协（青年人才托举）",
+    "summary": "",
+    "deadlineEstimated": true
+  },
+  {
+    "id": "cw1atinfr",
+    "type": "project",
+    "title": "广东省科学技术厅关于征集2028年度电子信息、新材料、新能源等领域指南建议的通知",
+    "org": "广东省科学技术厅",
+    "region": "广东",
+    "level": "province",
+    "disciplines": [
+      "城乡规划",
+      "建筑",
+      "风景园林",
+      "环境设计",
+      "城市气候",
+      "环境健康"
+    ],
+    "deadline": "",
+    "deadlineText": "通知发布日 2026年12月30日（截止日待核实）",
+    "publishedAt": "2026-12-30",
+    "sourceUrl": "https://gdstc.gd.gov.cn/zwgk_n/tzgg/content/post_5011482.html",
+    "sourceName": "广东省科学技术厅 · 通知公告",
+    "summary": "",
+    "deadlineEstimated": true
+  },
+  {
+    "id": "cwt4xk4p",
+    "type": "project",
+    "title": "云南省科技厅关于公示2027年中央引导地方科技发展资金（第一批）拟支持项目的通知",
+    "org": "云南省科学技术厅",
+    "region": "云南",
+    "level": "province",
+    "disciplines": [
+      "城乡规划",
+      "建筑",
+      "风景园林",
+      "环境设计",
+      "城市气候",
+      "环境健康"
+    ],
+    "deadline": "",
+    "deadlineText": "通知发布日 2026年12月30日（截止日待核实）",
+    "publishedAt": "2026-12-30",
+    "sourceUrl": "https://kjt.yn.gov.cn/xwdt/tzgg/202612/t20261229_4403409.html",
+    "sourceName": "云南省科学技术厅 · 通知公告",
     "summary": "",
     "deadlineEstimated": true
   },
@@ -2336,101 +2403,9 @@ const ITEMS = [
     "deadlineEstimated": true
   },
   {
-    "id": "cw98u9mw",
+    "id": "cwei2a60",
     "type": "project",
-    "title": "省科技厅关于推荐申报国家重点研发计划“深海关键技术与装备”重点专项2026年度项目的通知",
-    "org": "湖北省科学技术厅",
-    "region": "湖北",
-    "level": "province",
-    "disciplines": [
-      "城乡规划",
-      "建筑",
-      "风景园林",
-      "环境设计",
-      "城市气候",
-      "环境健康"
-    ],
-    "deadline": "",
-    "deadlineText": "通知发布日 2026年12月29日（截止日待核实）",
-    "publishedAt": "2026-12-29",
-    "sourceUrl": "https://kjt.hubei.gov.cn/kjdt/tzgg/202612/t20261225_6153571.shtml",
-    "sourceName": "湖北省科学技术厅 · 通知公告",
-    "summary": "",
-    "deadlineEstimated": true
-  },
-  {
-    "id": "cwt4xk4p",
-    "type": "project",
-    "title": "云南省科技厅关于公示2027年中央引导地方科技发展资金（第一批）拟支持项目的通知",
-    "org": "云南省科学技术厅",
-    "region": "云南",
-    "level": "province",
-    "disciplines": [
-      "城乡规划",
-      "建筑",
-      "风景园林",
-      "环境设计",
-      "城市气候",
-      "环境健康"
-    ],
-    "deadline": "",
-    "deadlineText": "通知发布日 2026年12月29日（截止日待核实）",
-    "publishedAt": "2026-12-29",
-    "sourceUrl": "https://kjt.yn.gov.cn/xwdt/tzgg/202612/t20261229_4403409.html",
-    "sourceName": "云南省科学技术厅 · 通知公告",
-    "summary": "",
-    "deadlineEstimated": true
-  },
-  {
-    "id": "cwheeij5",
-    "type": "project",
-    "title": "湖北省科技计划项目2026年第十批验收结果公示",
-    "org": "湖北省科学技术厅",
-    "region": "湖北",
-    "level": "province",
-    "disciplines": [
-      "城乡规划",
-      "建筑",
-      "风景园林",
-      "环境设计",
-      "城市气候",
-      "环境健康"
-    ],
-    "deadline": "",
-    "deadlineText": "通知发布日 2026年12月29日（截止日待核实）",
-    "publishedAt": "2026-12-29",
-    "sourceUrl": "https://kjt.hubei.gov.cn/kjdt/tzgg/202612/t20261229_6156267.shtml",
-    "sourceName": "湖北省科学技术厅 · 通知公告",
-    "summary": "",
-    "deadlineEstimated": true
-  },
-  {
-    "id": "cw12w1lon",
-    "type": "project",
-    "title": "云南省科技厅关于开展2026年度火炬统计调查工作的通知",
-    "org": "云南省科学技术厅",
-    "region": "云南",
-    "level": "province",
-    "disciplines": [
-      "城乡规划",
-      "建筑",
-      "风景园林",
-      "环境设计",
-      "城市气候",
-      "环境健康"
-    ],
-    "deadline": "",
-    "deadlineText": "通知发布日 2026年12月29日（截止日待核实）",
-    "publishedAt": "2026-12-29",
-    "sourceUrl": "https://kjt.yn.gov.cn/xwdt/tzgg/202612/t20261225_4402763.html",
-    "sourceName": "云南省科学技术厅 · 通知公告",
-    "summary": "",
-    "deadlineEstimated": true
-  },
-  {
-    "id": "cwoef0t8",
-    "type": "project",
-    "title": "关于组织申报国家重点研发计划“深海关键技术与装备”“中医药关键技术装备”等4个重点专项2026年度项目的通知",
+    "title": "2026年项目验收结果公示 （第二十批25项）",
     "org": "贵州省科学技术厅",
     "region": "贵州",
     "level": "province",
@@ -2443,10 +2418,31 @@ const ITEMS = [
       "环境健康"
     ],
     "deadline": "",
-    "deadlineText": "通知发布日 2026年12月28日（截止日待核实）",
-    "publishedAt": "2026-12-28",
-    "sourceUrl": "http://kjt.guizhou.gov.cn/xwzx/tzgg_73876/202612/t20261222_91228874.html",
+    "deadlineText": "通知发布日 2026年12月30日（截止日待核实）",
+    "publishedAt": "2026-12-30",
+    "sourceUrl": "http://kjt.guizhou.gov.cn/xwzx/tzgg_73876/202612/t20261228_91244182.html",
     "sourceName": "贵州省科学技术厅 · 通知公告",
+    "summary": "",
+    "deadlineEstimated": true
+  },
+  {
+    "id": "cw1hmnf4u",
+    "type": "project",
+    "title": "科技部党组传达学习贯彻中央经济工作会议精神",
+    "org": "科技部",
+    "region": "国家",
+    "level": "national",
+    "disciplines": [
+      "环境科学",
+      "遥感",
+      "生态学",
+      "社会科学"
+    ],
+    "deadline": "",
+    "deadlineText": "通知发布日 2026年12月30日（截止日待核实）",
+    "publishedAt": "2026-12-30",
+    "sourceUrl": "https://www.most.gov.cn/kjbgz/202612/t20261211_197896.html",
+    "sourceName": "科技部",
     "summary": "",
     "deadlineEstimated": true
   }
